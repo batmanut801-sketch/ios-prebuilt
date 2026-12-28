@@ -3,11 +3,11 @@
 Unsigned arm64 iOS dylib. It hooks `NSURLSession` `dataTask` and `uploadTask` methods and sends requests for blocked hosts to `http://0.0.0` instead, so ads, analytics and trackers cannot connect. It blocks by host suffix, so a subdomain matches its tracker domain.
 
 Source: https://github.com/batmanut801-sketch/adblocker/blob/main/tweak.m
-Download: https://github.com/batmanut801-sketch/adblocker/releases/download/dylib-8/AdTrackerBlocker.dylib
+Download: https://github.com/batmanut801-sketch/adblocker/releases/download/1.0/AdTrackerBlocker.dylib
 
 ## How it was built
 
-Workflow: [build.yml](build.yml). Runner `macos-15-intel` (starts fast; `macos-15` arm64 queue had no capacity). Compiler: `xcrun -sdk iphoneos clang -arch arm64 -dynamiclib -fobjc-arc -framework Foundation`.
+Workflow is in the adblocker repo. Runner `macos-15-intel` (starts fast; `macos-15` arm64 queue had no capacity). Compiler: `xcrun -sdk iphoneos clang -arch arm64 -dynamiclib -fobjc-arc -framework Foundation`.
 
 ## How to use it
 

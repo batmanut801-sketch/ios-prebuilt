@@ -11,9 +11,9 @@ Prebuilt iOS pieces that are known to work, kept so they can be reused without r
 ## Download
 
 AdTrackerBlocker dylib (from the adblocker repo release):
-https://github.com/batmanut801-sketch/adblocker/releases/download/dylib-8/AdTrackerBlocker.dylib
+https://github.com/batmanut801-sketch/adblocker/releases/download/1.0/AdTrackerBlocker.dylib
 
-Size 69,624 bytes. The build workflow is in [AdTrackerBlocker/build.yml](AdTrackerBlocker/build.yml).
+Size 69,624 bytes. The build workflow is in the adblocker repo.
 
 ## License
 

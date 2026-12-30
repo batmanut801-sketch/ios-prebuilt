@@ -11,7 +11,7 @@ IPv4 connections are not changed. The phone's own network settings are not chang
 
 Source: https://github.com/batmanut801-sketch/ipv6blocker/blob/main/IPv6Blocker.m
 Test: https://github.com/batmanut801-sketch/ipv6blocker/blob/main/tests/block_test.c
-Download: https://github.com/batmanut801-sketch/ipv6blocker/releases/download/dylib-3/IPv6Blocker.dylib
+Download: https://github.com/batmanut801-sketch/ipv6blocker/releases/download/dylib-4/IPv6Blocker.dylib
 
 ## How it was built
 
@@ -26,17 +26,20 @@ The workflow also builds the same source for the macOS runner and runs `tests/bl
 3. Inject it into the app binary (for example with `insert_dylib` or your signer's dylib option), load command `@executable_path/IPv6Blocker.dylib`.
 4. In LCSign/FlareStore, add the dylib in the dylib field before you sign. Then sign the IPA with your certificate and install it.
 
-## Release dylib-3
+## Release dylib-4
 
-- URL: https://github.com/batmanut801-sketch/ipv6blocker/releases/download/dylib-3/IPv6Blocker.dylib
+- URL: https://github.com/batmanut801-sketch/ipv6blocker/releases/download/dylib-4/IPv6Blocker.dylib
 - Asset: `IPv6Blocker.dylib`, size 67,464 bytes
-- Commit: `d7f33775381b5fca8377c5832b0753828e27269f`
+- Release title: `IPv6Blocker dylib-4`
+- Commit: `d6001e60e1193ea6e52f36f4e46d57a4dc0430c1`
 - SHA256: `464692c808b1dbf5b28b9fe912369fd8e8c1eb3d6f350b44e904058d469ab375`
 - Type: Mach-O 64-bit arm64 dynamically linked shared library
 
+The SHA256 is the same as `dylib-2` and `dylib-3` because the source code did not change.
+
 ## Tested
 
-The build, the behavior test and the release workflow passed on 2026-12-30 (run 52768031477, run number 3, all steps success). The dylib has not yet been tested inside a signed app on an iPhone.
+The build, the behavior test and the release workflow passed on 2026-12-30 (run 52770784857, run number 4, all steps success). The dylib has not yet been tested inside a signed app on an iPhone.
 
 ## Limits
 

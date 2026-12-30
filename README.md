@@ -16,10 +16,10 @@ https://github.com/batmanut801-sketch/adblocker/releases/download/1.0/AdTrackerB
 
 Size 69,624 bytes. The build workflow is in the adblocker repo.
 
-IPv6Blocker dylib (from the ipv6blocker repo release dylib-3):
-https://github.com/batmanut801-sketch/ipv6blocker/releases/download/dylib-3/IPv6Blocker.dylib
+IPv6Blocker dylib (from the ipv6blocker repo release dylib-4):
+https://github.com/batmanut801-sketch/ipv6blocker/releases/download/dylib-4/IPv6Blocker.dylib
 
-Size 67,464 bytes. Built from commit `d7f3377`. SHA256:
+Size 67,464 bytes. Built from commit `d6001e6`. SHA256:
 `464692c808b1dbf5b28b9fe912369fd8e8c1eb3d6f350b44e904058d469ab375`.
 Check a download on a Mac with `shasum -a 256 IPv6Blocker.dylib`.
 The build workflow is in the ipv6blocker repo and a copy is in [IPv6Blocker/build.yml](IPv6Blocker/build.yml).
